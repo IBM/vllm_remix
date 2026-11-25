@@ -91,6 +91,6 @@ perceptron==0.1.4
 # Required for the multi-modal models test
 timm==1.0.17
 # Required for plugins test
-albumentations==1.4.6
+albumentations==1.4.24
 # Pin transformers version
 transformers==4.57.3
