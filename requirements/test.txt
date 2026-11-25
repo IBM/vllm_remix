@@ -85,7 +85,7 @@ bounded-pool-executor==0.0.3
     # via pqdm
 buildkite-test-collector==0.1.9
     # via -r requirements/test.in
-cachetools==7.3.3
+cachetools==8.0.2
     # via
     #   mlflow-skinny
     #   mlflow-tracing
