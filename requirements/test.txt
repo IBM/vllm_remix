@@ -999,7 +999,7 @@ requests==2.34.2
     #   transformers
 responses==0.26.3
     # via genai-perf
-rich==13.9.4
+rich==15.0.0
     # via
     #   genai-perf
     #   lightning
