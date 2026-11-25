@@ -1341,7 +1341,7 @@ uvicorn==0.54.0
     #   mlflow-skinny
 vector-quantize-pytorch==1.34.1
     # via -r requirements/test.in
-virtualenv==21.14.5
+virtualenv==21.15.12
     # via ray
 vocos==0.1.0
     # via -r requirements/test.in
