@@ -440,7 +440,7 @@ lightly==1.6.1
     # via
     #   terratorch
     #   torchgeo
-lightning==2.5.1.post0
+lightning==2.6.6
     # via
     #   terratorch
     #   torchgeo
