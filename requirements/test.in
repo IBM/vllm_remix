@@ -61,3 +61,4 @@ gpt-oss >= 0.0.7; python_version > '3.11'
 perceptron # required for isaac test
 torchgeo>=0.7.0
 pillow>=13.0.0
+virtualenv>=21.14.9
