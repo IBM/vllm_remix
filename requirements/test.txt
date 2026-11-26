@@ -22,7 +22,7 @@ aiosignal==1.4.0
     # via aiohttp
 albucore==0.0.16
     # via terratorch
-albumentations==1.4.6
+albumentations==1.4.24
     # via
     #   -r requirements/test.in
     #   terratorch
