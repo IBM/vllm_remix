@@ -73,11 +73,11 @@ blobfile==3.3.0
     # via -r requirements/test.in
 bm25s==0.3.16
     # via mteb
-boto3==1.44.11
+boto3==1.44.19
     # via
     #   runai-model-streamer-s3
     #   tensorizer
-botocore==1.44.11
+botocore==1.44.19
     # via
     #   boto3
     #   s3transfer
