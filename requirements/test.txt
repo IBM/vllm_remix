@@ -1143,7 +1143,7 @@ tenacity==9.2.1
     #   lm-eval
 tensorboardx==2.6.5
     # via lightning
-tensorizer==2.10.1
+tensorizer==2.12.1
     # via -r requirements/test.in
 termcolor==3.3.0
     # via gpt-oss
